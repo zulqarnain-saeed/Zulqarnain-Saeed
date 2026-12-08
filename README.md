@@ -1,49 +1,41 @@
-<div align="center">
-
 # Zulqarnain Saeed
 
-**Computer Science Undergraduate | C++ & Systems Development | Exploring AI & Cybersecurity**
+**Computer Science Undergraduate | C++ Software Development | Exploring AI and Cybersecurity**
 
-BS Computer Science · University of Central Punjab · Lahore, Pakistan  
-CGPA **3.56/4.00** · 5th Semester · Open to internships
+BS Computer Science, University of Central Punjab, Lahore, Pakistan | Expected graduation: 2028 | CGPA: **3.53/4.00**
 
 [Portfolio](https://zulqarnain-saeed.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/zulqarnain-saeed/) · [Email](mailto:zulqarnainsaeed2005@gmail.com)
 
-</div>
+## About
 
-## About me
+I build practical projects to strengthen my skills in C++, data structures and algorithms, object-oriented programming, and operating systems. My work includes educational systems simulators and web interfaces. I am currently exploring AI and cybersecurity while seeking software engineering internship opportunities.
 
-I develop practical software projects that strengthen my understanding of data structures, algorithms, object-oriented design, and operating systems. My recent C++ work includes an emergency-response simulator and an interactive OS simulator. I'm continuing to build my technical foundation while exploring cybersecurity and AI.
+## Selected projects
 
-## Featured projects
-
-| Project | What it demonstrates | Stack |
+| Project | Description | Technologies |
 | --- | --- | --- |
-| [Nexus Grid](https://github.com/zulqarnain-saeed/Nexus-Grid-Recommendation-System) | Emergency response, routing, inventory and citizen lookup simulations | C++, graphs, Dijkstra, heaps, hash tables |
-| [Interactive OS Simulator](https://github.com/zulqarnain-saeed/Interactive-OS-Simulator) | Process scheduling, memory, device and file-system simulation | C++, OOP, STL |
-| [ZAQ Bank Management System](https://github.com/zulqarnain-saeed/Zaq_Bank_Management_System) | Account operations, transaction history and persistent records | C++, file handling |
-| [Video Splicer](https://github.com/zulqarnain-saeed/video_splicer) | Browser-based video trim and join interface | HTML, CSS, JavaScript |
-
-These are educational or personal projects. The simulators model system behavior rather than operating production services.
+| [Nexus Grid](https://github.com/zulqarnain-saeed/Nexus-Grid-Recommendation-System) | Emergency-response simulation with graph routing, dispatch, inventory and citizen lookup | C++, DSA |
+| [Interactive OS Simulator](https://github.com/zulqarnain-saeed/Interactive-OS-Simulator) | Simulation of process scheduling, memory, file-system and device operations | C++, OOP, STL |
+| [ZAQ Bank Management System](https://github.com/zulqarnain-saeed/Zaq_Bank_Management_System) | Educational banking workflow simulator with text-file persistence | C++, file handling |
+| [Video Splicer](https://github.com/zulqarnain-saeed/video_splicer) | Browser-based video cutting interface using browser media APIs | HTML, CSS, JavaScript |
 
 ## Technical skills
 
-**Programming:** C++, C, Python, SQL/MySQL, JavaScript, HTML, CSS  
-**Computer science:** Data Structures & Algorithms, OOP, graph algorithms, operating systems, DBMS  
-**Tools:** Git, GitHub, Visual Studio, VS Code, Ubuntu/Linux fundamentals
+- **Languages:** C++, C, Python, SQL/MySQL, JavaScript, HTML, CSS
+- **Computer science:** Data structures and algorithms, OOP, graph algorithms, operating systems, DBMS
+- **Tools:** Git, GitHub, Visual Studio, VS Code, Ubuntu/Linux fundamentals
 
-## Experience & achievements
+## Experience and achievements
 
-- **HPE CodeWars 2025:** 17th place, 1,730 points in C++ programming challenges.
-- **Student Ambassador, Success Factor:** Campus and social media educational outreach (Nov 2026–present).
-- **Customer Support Representative, Mindbridge:** Customer troubleshooting, communication and CRM documentation (May–Jul 2024).
-- **Linux Essentials:** Cisco Networking Academy / NDG (2026).
-- **Google:** Technical Support Fundamentals; The Bits and Bytes of Computer Networking.
+- **HPE CodeWars 2025:** 17th place, 1,730 points in C++ programming challenges
+- **Student Ambassador, Success Factor:** Student outreach and engagement (Nov 2026–present)
+- **Customer Support Representative, Mindbridge:** Customer support, troubleshooting and CRM documentation (May–Jul 2024)
+- **Certifications:** Linux Essentials (Cisco Networking Academy/NDG); Google's networking and technical support courses
 
 ## Contact
 
-- **Portfolio:** https://zulqarnain-saeed.netlify.app/
-- **Email:** zulqarnainsaeed2005@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/zulqarnain-saeed/
+- Portfolio: https://zulqarnain-saeed.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/zulqarnain-saeed/
+- Email: zulqarnainsaeed2005@gmail.com
 
-*Open to software engineering internships and opportunities to learn through real projects.*
+Projects listed here are academic or personal work; simulations are not production systems.
