@@ -1,40 +1,44 @@
+import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
 import { profile } from "@/data/portfolio";
 
 export function Footer() {
   return (
     <footer className="border-t border-line bg-bg">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-4">
-        <div className="md:col-span-2">
-          <a href="#top" className="font-display text-xl font-semibold">
-            ZS<span className="text-lime">.</span>
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-7 lg:grid-cols-[1.7fr_.8fr_.8fr]">
+        <div>
+          <a href="#top" className="inline-flex items-center gap-2 font-display text-xl font-bold">
+            <span className="grid size-10 place-items-center rounded-xl border border-lime/30 bg-lime/10 text-sm text-lime">ZS</span>
+            Zulqarnain Saeed<span className="text-lime">.</span>
           </a>
-          <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted">
-            Computer Science undergraduate at the University of Central Punjab. C++, Python, and the web — studying toward DevOps.
+          <p className="mt-4 max-w-sm text-sm leading-[1.8] text-muted">
+            Computer Science undergraduate at UCP. Building thoughtful C++ applications, exploring systems and creating web experiences.
           </p>
+          <p className="mt-4 text-xs text-dim">Lahore, Pakistan · Open to software engineering internships.</p>
         </div>
-        <div>
-          <h2 className="text-xs tracking-widest text-dim uppercase">Navigate</h2>
-          <ul className="mt-3 space-y-2 text-sm">
-            <li><a className="hover:text-lime" href="#about">About</a></li>
-            <li><a className="hover:text-lime" href="#projects">Projects</a></li>
-            <li><a className="hover:text-lime" href="#experience">Experience</a></li>
-            <li><a className="hover:text-lime" href="#certificates">Certificates</a></li>
+        <nav aria-label="Footer navigation">
+          <h2 className="text-xs font-bold tracking-[.18em] text-dim uppercase">Explore</h2>
+          <ul className="mt-4 space-y-3 text-sm">
+            <li><a href="#about" className="hover:text-lime">About</a></li>
+            <li><a href="#skills" className="hover:text-lime">Skills</a></li>
+            <li><a href="#projects" className="hover:text-lime">Projects</a></li>
+            <li><a href="#education" className="hover:text-lime">Education</a></li>
+            <li><a href="#experience" className="hover:text-lime">Experience</a></li>
+            <li><a href="#certificates" className="hover:text-lime">Certifications</a></li>
           </ul>
-        </div>
+        </nav>
         <div>
-          <h2 className="text-xs tracking-widest text-dim uppercase">Connect</h2>
-          <ul className="mt-3 space-y-2 text-sm">
-            <li><a className="hover:text-lime" href={profile.github} target="_blank" rel="noreferrer">GitHub</a></li>
-            <li><a className="hover:text-lime" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
-            <li><a className="hover:text-lime" href={profile.leetcode} target="_blank" rel="noreferrer">LeetCode</a></li>
-            <li><a className="hover:text-lime" href={profile.hackerrank} target="_blank" rel="noreferrer">HackerRank</a></li>
-            <li><a className="text-lime" href={`mailto:${profile.email}`}>{profile.email}</a></li>
+          <h2 className="text-xs font-bold tracking-[.18em] text-dim uppercase">Get in touch</h2>
+          <ul className="mt-4 space-y-3 text-sm">
+            <li><a href={profile.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-lime"><Github className="size-4" /> GitHub</a></li>
+            <li><a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-lime"><Linkedin className="size-4" /> LinkedIn</a></li>
+            <li><a href={"mailto:" + profile.email} className="inline-flex items-center gap-2 break-all text-lime hover:underline"><Mail className="size-4 shrink-0" /> {profile.email}</a></li>
+            <li><a href={profile.resume} className="hover:text-lime">View printable CV</a></li>
           </ul>
         </div>
       </div>
-      <div className="mx-auto flex max-w-6xl flex-col gap-2 border-t border-line px-4 py-5 text-sm text-dim sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <p>© {new Date().getFullYear()} Zulqarnain Saeed</p>
-        <a href="#top" className="hover:text-lime">Back to top</a>
+      <div className="mx-auto flex max-w-6xl flex-col gap-3 border-t border-line px-5 py-6 text-xs text-dim sm:flex-row sm:items-center sm:justify-between sm:px-7">
+        <p>© {new Date().getFullYear()} Zulqarnain Saeed · Built with React, TypeScript & Vite.</p>
+        <a href="#top" className="inline-flex min-h-11 items-center gap-2 font-semibold text-muted hover:text-lime">Back to top <ArrowUp className="size-3.5" /></a>
       </div>
     </footer>
   );
