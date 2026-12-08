@@ -1,0 +1,45 @@
+name: Portfolio Browser Smoke Tests
+
+on:
+  push:
+    branches: [portfolio-refresh-dec-2026]
+  pull_request:
+    branches: [main]
+
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install application dependencies
+        run: npm ci
+      - name: Install browser test runner and Chromium
+        run: |
+          npm install --no-save --package-lock=false @playwright/test
+          npx playwright install chromium --with-deps
+      - name: Build production site
+        run: npm run build
+      - name: Run browser smoke tests
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4173 > /tmp/portfolio-preview.log 2>&1 &
+          for attempt in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:4173/ > /dev/null; then break; fi
+            sleep 1
+          done
+          npx playwright test tests/portfolio.spec.ts --browser chromium --reporter=line
+      - name: Upload screenshot and test report (if available)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-browser-results
+          path: |
+            test-results/
+            playwright-report/
+          if-no-files-found: ignore
