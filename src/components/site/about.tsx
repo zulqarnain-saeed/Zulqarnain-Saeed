@@ -13,11 +13,11 @@ export function About() {
       <div className="grid items-start gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-20">
         <div>
           <p className="eyebrow">01 / About</p>
-          <h2 className="section-title">Curious by nature.<br /><span className="text-lime">Practical by choice.</span></h2>
+          <h2 className="section-title">Curious by nature.<br /><span className="text-gold">Practical by choice.</span></h2>
           <p className="section-intro">
             I enjoy the process of taking a concept from a diagram or idea to software that people can actually interact with.
           </p>
-          <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-lime hover:underline">
+          <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-gold hover:underline">
             Explore my GitHub <ArrowUpRight className="size-4" />
           </a>
         </div>
@@ -37,7 +37,7 @@ export function About() {
           <div className="mt-8 grid gap-3 sm:grid-cols-3">
             {principles.map(({ title, text, icon: Icon }) => (
               <div key={title} className="glass-card p-5">
-                <span className="inline-flex size-10 items-center justify-center rounded-xl bg-lime/10 text-lime">
+                <span className="inline-flex size-10 items-center justify-center rounded-xl bg-gold/10 text-gold">
                   <Icon className="size-5" />
                 </span>
                 <h3 className="mt-4 font-display text-base font-semibold">{title}</h3>
