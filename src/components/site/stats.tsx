@@ -12,7 +12,7 @@ export function Stats() {
       <dl className="metric-grid mx-auto grid max-w-6xl grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
         {stats.map((stat) => (
           <div key={stat.label} className="px-5 py-7 sm:px-7 sm:py-9">
-            <dt className="font-display text-3xl font-bold tracking-tight text-lime lg:text-4xl">
+            <dt className="font-display text-3xl font-bold tracking-tight text-gold lg:text-4xl">
               {stat.value}
               {stat.unit ? <span className="ml-1 text-sm font-medium text-muted">{stat.unit}</span> : null}
             </dt>
