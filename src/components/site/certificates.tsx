@@ -1,59 +1,56 @@
 import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Award, ChevronDown } from "lucide-react";
 import { certificates } from "@/data/portfolio";
 
 export function Certificates() {
-  const [open, setOpen] = useState(false);
+  const [expanded, setExpanded] = useState(false);
   const featured = certificates.filter((item) => item.featured);
-  const extra = certificates.filter((item) => !item.featured);
-  const shown = open ? certificates : featured;
+  const shown = expanded ? certificates : featured;
+  const additional = certificates.length - featured.length;
 
   return (
-    <section id="certificates" className="scroll-mt-20 border-t border-line bg-elev">
-      <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-        <p className="text-xs font-medium tracking-widest text-lime uppercase">06 — Certificates</p>
-        <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-          Credentials you can open and check.
-        </h2>
-        <p className="mt-3 max-w-2xl text-muted">
-          Three up front. The rest stay collapsed until you ask. Each link goes to the issuer’s verify page, or LinkedIn when that is the only public record.
-        </p>
-        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-          {shown.map((item) => (
-            <article key={item.id} className="flex flex-col rounded-card border border-line bg-bg p-5">
-              <p className="text-xs tracking-wide text-dim uppercase">
-                {item.issuer} · {item.track}
-              </p>
-              <h3 className="mt-3 font-display text-xl font-semibold leading-snug">{item.title}</h3>
-              <p className="mt-2 text-sm text-muted">{item.when}</p>
-              <p className="mt-1 text-xs break-all text-dim">{item.credential}</p>
-              <a
-                href={item.href}
-                target="_blank"
-                rel="noreferrer"
-                className="mt-5 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-lime"
-              >
-                Verify <ArrowUpRight className="size-4" />
-              </a>
-            </article>
-          ))}
+    <section id="certificates" className="scroll-mt-24 border-y border-line bg-elev">
+      <div className="section-shell">
+        <p className="eyebrow">07 / Certifications</p>
+        <div className="flex flex-wrap items-end justify-between gap-5">
+          <div>
+            <h2 className="section-title">Courses that add<br /><span className="text-lime">to the foundation.</span></h2>
+            <p className="section-intro">Linux, networking, programming, security and professional development, drawn from my existing certificate records.</p>
+          </div>
+          <span className="rounded-full border border-line bg-bg px-4 py-2 text-sm text-muted">{certificates.length} listed credentials</span>
         </div>
-        <div className="mt-8 flex justify-center">
-          <button
-            type="button"
-            className="inline-flex min-h-11 items-center rounded-full border border-line bg-bg px-5 text-sm font-semibold hover:border-lime"
-            aria-expanded={open}
-            onClick={() => {
-              setOpen((value) => !value);
-              if (open) {
-                requestAnimationFrame(() => {
-                  document.getElementById("certificates")?.scrollIntoView({ behavior: "smooth", block: "start" });
-                });
-              }
-            }}
-          >
-            {open ? "Show fewer certificates" : `See ${extra.length} more certificates`}
+        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          {shown.map((item) => {
+            const externalCredential = item.href.startsWith("https://www.coursera.org/verify/") || item.href.startsWith("https://www.netacad.com/");
+            return (
+              <article key={item.id} className="certificate-card flex flex-col rounded-card border border-line bg-bg p-6">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="grid size-10 place-items-center rounded-xl border border-lime/20 bg-lime/10 text-lime">
+                    <Award className="size-5" />
+                  </span>
+                  <span className="rounded-full border border-line px-3 py-1 text-[11px] text-muted">{item.when}</span>
+                </div>
+                <p className="mt-5 text-[11px] font-bold tracking-[.12em] text-lime uppercase">{item.track}</p>
+                <h3 className="mt-2 flex-1 font-display text-[19px] font-semibold leading-snug">{item.title}</h3>
+                <p className="mt-3 text-sm text-muted">{item.issuer}</p>
+                <a href={item.href} target="_blank" rel="noopener noreferrer"
+                  aria-label={(externalCredential ? "Open credential for " : "View LinkedIn record for ") + item.title}
+                  className="mt-6 inline-flex min-h-11 items-center justify-between gap-2 border-t border-line pt-4 text-sm font-bold text-lime hover:underline">
+                  {externalCredential ? "View credential" : "View LinkedIn record"} <ArrowUpRight className="size-4" />
+                </a>
+              </article>
+            );
+          })}
+        </div>
+        <div className="mt-8 flex flex-col items-center gap-3">
+          <button type="button" aria-expanded={expanded} aria-controls="all-certificates" className="outline-btn"
+            onClick={() => setExpanded((previous) => !previous)}>
+            {expanded ? "Show featured certificates" : "View all " + certificates.length + " certificates"}
+            <ChevronDown className={"size-4 transition-transform " + (expanded ? "rotate-180" : "")} />
           </button>
+          <span id="all-certificates" className="text-center text-xs text-dim">
+            {additional} additional entries from existing portfolio records. Credential links open in a new tab.
+          </span>
         </div>
       </div>
     </section>
