@@ -1,0 +1,32 @@
+name: Portfolio QA
+
+on:
+  push:
+    branches: [main, portfolio-refresh-dec-2026]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-check:
+    name: Validate content and build Vite app
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install pinned dependencies
+        run: npm ci
+      - name: Validate portfolio content and internal links
+        run: node scripts/verify-portfolio.mjs
+      - name: Typecheck and build
+        run: npm run build
+      - name: Check generated files
+        run: |
+          test -f dist/index.html
+          test -f dist/resume.html
+          test -f dist/me.jpg
+          test -f dist/projects/zentorix.jpg

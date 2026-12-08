@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { profile } from "@/data/portfolio";
 import { cn } from "@/lib/cn";
 
 const links = [
   { href: "#about", label: "About" },
   { href: "#work", label: "Focus" },
-  { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
+  { href: "#education", label: "Education" },
   { href: "#experience", label: "Experience" },
   { href: "#certificates", label: "Certificates" },
   { href: "#contact", label: "Contact" },
@@ -15,101 +15,80 @@ const links = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const [active, setActive] = useState("#about");
+  const [active, setActive] = useState("");
 
   useEffect(() => {
-    const sections = links
-      .map((link) => document.querySelector(link.href))
-      .filter((node): node is Element => Boolean(node));
     const observer = new IntersectionObserver(
       (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
+        const visible = entries.filter((entry) => entry.isIntersecting)
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible?.target.id) setActive(`#${visible.target.id}`);
+        if (visible?.target.id) setActive("#" + visible.target.id);
       },
-      { rootMargin: "-40% 0px -50% 0px", threshold: [0.15, 0.4] },
+      { rootMargin: "-30% 0px -55% 0px", threshold: [0.1, 0.45] },
     );
-    sections.forEach((section) => observer.observe(section));
+    links.forEach((link) => {
+      const node = document.getElementById(link.href.slice(1));
+      if (node) observer.observe(node);
+    });
     return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    if (open) window.addEventListener("keydown", closeOnEscape);
     return () => {
       document.body.style.overflow = "";
+      window.removeEventListener("keydown", closeOnEscape);
     };
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/80 bg-bg/80 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
-        <a href="#top" className="font-display text-xl font-semibold tracking-tight">
-          ZS<span className="text-lime">.</span>
+    <header className="sticky top-0 z-40 border-b border-line/60 bg-bg/95 backdrop-blur-xl">
+      <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-3 px-5 sm:px-7">
+        <a href="#top" onClick={() => setOpen(false)} aria-label="Zulqarnain Saeed, back to top" className="group flex items-center gap-2 font-display text-lg font-bold tracking-tight">
+          <span className="grid size-10 place-items-center rounded-xl border border-lime/30 bg-lime/10 text-sm text-lime">ZS</span>
+          <span className="hidden sm:inline">Zulqarnain<span className="text-lime">.</span></span>
         </a>
-        <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
+
+        <nav aria-label="Main navigation" className="hidden items-center gap-0.5 lg:flex">
           {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className={cn(
-                "rounded-full px-3 py-2 text-sm text-muted transition-colors hover:text-fg",
-                active === link.href && "bg-surface text-fg",
-              )}
-            >
+            <a key={link.href} href={link.href} aria-current={active === link.href ? "location" : undefined}
+              className={cn("rounded-full px-2.5 py-2 text-[13px] font-medium text-muted transition-colors hover:bg-surface hover:text-fg",
+                active === link.href && "bg-surface text-lime")}>
               {link.label}
             </a>
           ))}
         </nav>
+
         <div className="flex items-center gap-2">
-          <a
-            href={profile.resume}
-            download="Zulqarnain_Saeed_Resume.pdf"
-            className="hidden rounded-full border border-line px-3 py-2 text-sm text-fg hover:border-lime hover:text-lime sm:inline-flex"
-          >
-            CV
+          <a href={profile.resume} className="hidden min-h-10 items-center gap-1.5 rounded-full border border-line px-4 text-sm font-semibold text-fg hover:border-lime hover:text-lime sm:inline-flex">
+            View CV <ArrowUpRight className="size-3.5" />
           </a>
-          <a
-            href="#contact"
-            className="inline-flex min-h-11 items-center rounded-full bg-lime px-4 py-2 text-sm font-semibold text-ink hover:bg-lime/90"
-          >
-            Hire me
-          </a>
-          <button
-            type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full border border-line lg:hidden"
-            aria-expanded={open}
-            aria-label={open ? "Close menu" : "Open menu"}
-            onClick={() => setOpen((value) => !value)}
-          >
+          <a href="#contact" onClick={() => setOpen(false)} className="primary-btn !min-h-10 !px-4">Let's connect</a>
+          <button type="button" id="menu-toggle" className="inline-flex size-11 items-center justify-center rounded-full border border-line text-fg lg:hidden"
+            aria-expanded={open} aria-controls="mobile-navigation" aria-label={open ? "Close navigation menu" : "Open navigation menu"}
+            onClick={() => setOpen((value) => !value)}>
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
         </div>
       </div>
-      {open ? (
-        <div className="fixed inset-x-0 top-16 bottom-0 z-40 overflow-y-auto border-t border-line bg-bg lg:hidden">
-          <nav aria-label="Mobile" className="mx-auto flex max-w-6xl flex-col px-4 py-3 sm:px-6">
+
+      {open && (
+        <div id="mobile-navigation" className="absolute inset-x-0 top-full z-40 h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-bg lg:hidden">
+          <nav aria-label="Mobile navigation" className="mx-auto flex max-w-6xl flex-col px-5 py-5 sm:px-7">
             {links.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="border-b border-line py-3 font-display text-lg"
-                onClick={() => setOpen(false)}
-              >
+              <a key={link.href} href={link.href} onClick={() => setOpen(false)}
+                className="border-b border-line py-3.5 font-display text-lg font-semibold hover:text-lime">
                 {link.label}
               </a>
             ))}
-            <a
-              href={profile.resume}
-              download="Zulqarnain_Saeed_Resume.pdf"
-              className="py-3 text-lime"
-              onClick={() => setOpen(false)}
-            >
-              Download CV
-            </a>
+            <a href={profile.resume} onClick={() => setOpen(false)} className="py-4 text-sm font-semibold text-lime">View printable CV</a>
           </nav>
         </div>
-      ) : null}
+      )}
     </header>
   );
 }
