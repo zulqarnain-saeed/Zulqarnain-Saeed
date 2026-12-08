@@ -13,13 +13,13 @@ function Poster({
   children: ReactNode;
 }) {
   return (
-    <div className="relative h-full w-full bg-bg text-lime">
+    <div className="relative h-full w-full bg-bg text-gold">
       <svg viewBox="0 0 640 400" className="h-full w-full" role="img" aria-label={label}>
-        <rect width="640" height="400" fill="#142239" />
-        <text x="36" y="48" fill="#82ecd7" fontFamily="Space Grotesk, sans-serif" fontSize="14" letterSpacing="3">
+        <rect width="640" height="400" fill="#191815" />
+        <text x="36" y="48" fill="#f4d237" fontFamily="Archivo, sans-serif" fontSize="14" letterSpacing="3">
           {kicker}
         </text>
-        <text x="36" y="92" fill="#f1f7ff" fontFamily="Space Grotesk, sans-serif" fontSize="36" fontWeight="600">
+        <text x="36" y="92" fill="#f8f6ed" fontFamily="Archivo, sans-serif" fontSize="36" fontWeight="600">
           {title}
         </text>
         {children}
@@ -44,12 +44,12 @@ export function ProjectVisual({ project }: { project: Project }) {
   if (project.art === "nexus") {
     return (
       <Poster label="Route graph for Nexus Grid" kicker="C++  ·  DSA" title="Nexus Grid">
-        <g fill="none" stroke="#82ecd7" strokeWidth="1.5" opacity="0.35">
+        <g fill="none" stroke="#f4d237" strokeWidth="1.5" opacity="0.35">
           {Array.from({ length: 7 }, (_, i) => (
             <line key={i} x1={48 + i * 88} y1="130" x2={48 + i * 88} y2="360" />
           ))}
         </g>
-        <polyline points="80,320 180,210 300,250 420,160 560,200" fill="none" stroke="#82ecd7" strokeWidth="4" />
+        <polyline points="80,320 180,210 300,250 420,160 560,200" fill="none" stroke="#f4d237" strokeWidth="4" />
         {[
           [80, 320],
           [180, 210],
@@ -58,8 +58,8 @@ export function ProjectVisual({ project }: { project: Project }) {
           [560, 200],
         ].map(([x, y]) => (
           <g key={`${x}${y}`}>
-            <circle cx={x} cy={y} r="14" fill="#142239" stroke="#82ecd7" strokeWidth="3" />
-            <circle cx={x} cy={y} r="4" fill="#82ecd7" />
+            <circle cx={x} cy={y} r="14" fill="#191815" stroke="#f4d237" strokeWidth="3" />
+            <circle cx={x} cy={y} r="4" fill="#f4d237" />
           </g>
         ))}
       </Poster>
@@ -77,14 +77,14 @@ export function ProjectVisual({ project }: { project: Project }) {
               height="72"
               rx="12"
               fill="none"
-              stroke="#82ecd7"
+              stroke="#f4d237"
               strokeWidth={index === 0 ? 3 : 1.5}
             />
             <text
               x={56 + (index % 2) * 290}
               y={194 + Math.floor(index / 2) * 100}
-              fill="#f1f7ff"
-              fontFamily="Space Grotesk, sans-serif"
+              fill="#f8f6ed"
+              fontFamily="Archivo, sans-serif"
               fontSize="18"
             >
               {name}
@@ -97,13 +97,13 @@ export function ProjectVisual({ project }: { project: Project }) {
   if (project.art === "zaq") {
     return (
       <Poster label="Account ledger for ZAQ Bank" kicker="C++  ·  FILES" title="ZAQ Bank">
-        <rect x="36" y="140" width="568" height="210" rx="16" fill="none" stroke="#82ecd7" strokeWidth="2" />
+        <rect x="36" y="140" width="568" height="210" rx="16" fill="none" stroke="#f4d237" strokeWidth="2" />
         {["ACCT", "DEPOSIT", "TRANSFER", "HISTORY"].map((row, index) => (
           <g key={row}>
-            <text x="64" y={190 + index * 40} fill="#82ecd7" fontFamily="Space Grotesk, sans-serif" fontSize="16">
+            <text x="64" y={190 + index * 40} fill="#f4d237" fontFamily="Archivo, sans-serif" fontSize="16">
               {row}
             </text>
-            <line x1="220" x2="560" y1={184 + index * 40} y2={184 + index * 40} stroke="#f1f7ff" strokeWidth="2" opacity="0.35" />
+            <line x1="220" x2="560" y1={184 + index * 40} y2={184 + index * 40} stroke="#f8f6ed" strokeWidth="2" opacity="0.35" />
           </g>
         ))}
       </Poster>
@@ -112,8 +112,8 @@ export function ProjectVisual({ project }: { project: Project }) {
   if (project.art === "zsat") {
     return (
       <Poster label="ATM panel for Z-SAT Bank" kicker="C++  ·  BASICS" title="Z-SAT Bank">
-        <rect x="230" y="130" width="180" height="230" rx="16" fill="none" stroke="#82ecd7" strokeWidth="2" />
-        <rect x="254" y="154" width="132" height="48" rx="8" fill="#82ecd7" />
+        <rect x="230" y="130" width="180" height="230" rx="16" fill="none" stroke="#f4d237" strokeWidth="2" />
+        <rect x="254" y="154" width="132" height="48" rx="8" fill="#f4d237" />
         {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((key) => (
           <rect
             key={key}
@@ -123,7 +123,7 @@ export function ProjectVisual({ project }: { project: Project }) {
             height="26"
             rx="6"
             fill="none"
-            stroke="#82ecd7"
+            stroke="#f4d237"
           />
         ))}
       </Poster>
@@ -132,19 +132,19 @@ export function ProjectVisual({ project }: { project: Project }) {
   if (project.art === "zakat") {
     return (
       <Poster label="Nisab illustration for the Zakat calculator" kicker="C++  /  CALCULATOR" title="Zakat Calculator">
-        <circle cx="465" cy="250" r="88" fill="none" stroke="#82ecd7" strokeWidth="2" />
-        <circle cx="465" cy="250" r="52" fill="none" stroke="#82ecd7" strokeWidth="9" />
-        <text x="36" y="207" fill="#f1f7ff" fontFamily="Space Grotesk, sans-serif" fontSize="21">2.5% of net wealth</text>
-        <text x="36" y="248" fill="#b5c3d5" fontFamily="Space Grotesk, sans-serif" fontSize="15">Gold-based Nisab</text>
+        <circle cx="465" cy="250" r="88" fill="none" stroke="#f4d237" strokeWidth="2" />
+        <circle cx="465" cy="250" r="52" fill="none" stroke="#f4d237" strokeWidth="9" />
+        <text x="36" y="207" fill="#f8f6ed" fontFamily="Archivo, sans-serif" fontSize="21">2.5% of net wealth</text>
+        <text x="36" y="248" fill="#c5c0b3" fontFamily="Archivo, sans-serif" fontSize="15">Gold-based Nisab</text>
       </Poster>
     );
   }
   return (
     <Poster label={project.title + " project illustration"} kicker="C++  /  PROJECT" title={project.title}>
-      <rect x="40" y="148" width="560" height="210" rx="16" fill="none" stroke="#82ecd7" strokeWidth="1.5" opacity=".6" />
-      <text x="72" y="214" fill="#82ecd7" fontFamily="monospace" fontSize="22">{"{ }"}</text>
-      <text x="72" y="257" fill="#f1f7ff" fontFamily="Space Grotesk, sans-serif" fontSize="22">Explore the source code</text>
-      <text x="72" y="299" fill="#b5c3d5" fontFamily="Space Grotesk, sans-serif" fontSize="16">github.com/zulqarnain-saeed</text>
+      <rect x="40" y="148" width="560" height="210" rx="16" fill="none" stroke="#f4d237" strokeWidth="1.5" opacity=".6" />
+      <text x="72" y="214" fill="#f4d237" fontFamily="monospace" fontSize="22">{"{ }"}</text>
+      <text x="72" y="257" fill="#f8f6ed" fontFamily="Archivo, sans-serif" fontSize="22">Explore the source code</text>
+      <text x="72" y="299" fill="#c5c0b3" fontFamily="Archivo, sans-serif" fontSize="16">github.com/zulqarnain-saeed</text>
     </Poster>
   );
 }
