@@ -19,7 +19,7 @@ export function Certificates() {
           </div>
           <span className="rounded-full border border-line bg-bg px-4 py-2 text-sm text-muted">{certificates.length} listed credentials</span>
         </div>
-        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <div id="all-certificates" className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {shown.map((item) => {
             const externalCredential = item.href.startsWith("https://www.coursera.org/verify/") || item.href.startsWith("https://www.netacad.com/");
             return (
@@ -48,7 +48,7 @@ export function Certificates() {
             {expanded ? "Show featured certificates" : "View all " + certificates.length + " certificates"}
             <ChevronDown className={"size-4 transition-transform " + (expanded ? "rotate-180" : "")} />
           </button>
-          <span id="all-certificates" className="text-center text-xs text-dim">
+          <span className="text-center text-xs text-dim">
             {additional} additional entries from existing portfolio records. Credential links open in a new tab.
           </span>
         </div>
