@@ -18,7 +18,7 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: (project: 
         </div>
       </button>
       <div className="flex flex-1 flex-col p-6">
-        <p className="text-[11px] font-bold tracking-[.12em] text-lime uppercase">{project.eyebrow}</p>
+        <p className="text-[11px] font-bold tracking-[.12em] text-gold uppercase">{project.eyebrow}</p>
         <h3 className="mt-2 font-display text-[1.35rem] leading-snug font-semibold">{project.title}</h3>
         <p className="mt-3 flex-1 text-sm leading-[1.75] text-muted">{project.summary}</p>
         <ul className="mt-5 flex flex-wrap gap-2">
@@ -28,20 +28,20 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: (project: 
         </ul>
         <div className="mt-5 flex items-center justify-between gap-2 border-t border-line pt-4">
           <button type="button" onClick={() => onOpen(project)}
-            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-fg hover:text-lime">
+            className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-fg hover:text-gold">
             Case details <ArrowUpRight className="size-3.5" />
           </button>
           <div className="flex items-center gap-2">
             {project.live && (
               <a href={project.live} target="_blank" rel="noopener noreferrer"
                 aria-label={"Open live demo of " + project.title}
-                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-lime/30 bg-lime/10 px-3.5 text-[13px] font-semibold text-lime hover:bg-lime/20">
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-gold/30 bg-gold/10 px-3.5 text-[13px] font-semibold text-gold hover:bg-gold/20">
                 Live <ArrowUpRight className="size-3.5" />
               </a>
             )}
             <a href={project.github} target="_blank" rel="noopener noreferrer"
               aria-label={"View " + project.title + " source on GitHub"}
-              className="grid size-11 place-items-center rounded-full border border-line text-fg hover:border-lime hover:text-lime">
+              className="grid size-11 place-items-center rounded-full border border-line text-fg hover:border-gold hover:text-gold">
               <Github className="size-[18px]" />
             </a>
           </div>
@@ -83,11 +83,11 @@ export function Projects() {
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="eyebrow">04 / Selected projects</p>
-            <h2 className="section-title">Ideas brought to life.<br /><span className="text-lime">Code you can explore.</span></h2>
+            <h2 className="section-title">Ideas brought to life.<br /><span className="text-gold">Code you can explore.</span></h2>
             <p className="section-intro">Academic C++ systems, web interfaces and browser tools. Each project links to its source; live previews are provided where available.</p>
           </div>
           <a href="https://github.com/zulqarnain-saeed?tab=repositories" target="_blank" rel="noopener noreferrer"
-            className="inline-flex min-h-11 items-center gap-2 font-semibold text-lime hover:underline">
+            className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold hover:underline">
             Browse GitHub <ArrowUpRight className="size-4" />
           </a>
         </div>
@@ -114,7 +114,7 @@ export function Projects() {
                     <button type="button" key={item.id} aria-pressed={filter === item.id}
                       onClick={() => setFilter(item.id)}
                       className={cn("min-h-11 rounded-full border px-4 py-2 text-xs font-semibold transition-colors",
-                        filter === item.id ? "border-lime bg-lime text-ink" : "border-line bg-bg text-muted hover:border-lime hover:text-fg")}>
+                        filter === item.id ? "border-gold bg-gold text-ink" : "border-line bg-bg text-muted hover:border-gold hover:text-fg")}>
                       {item.label}
                     </button>
                   ))}
@@ -133,7 +133,7 @@ export function Projects() {
 
       <Dialog.Root open={Boolean(selected)} onOpenChange={(next) => { if (!next) setSelected(null); }}>
         <Dialog.Portal>
-          <Dialog.Overlay className="fixed inset-0 z-50 bg-[#020711]/85 backdrop-blur-md" />
+          <Dialog.Overlay className="fixed inset-0 z-50 bg-[#050505]/90 backdrop-blur-md" />
           <Dialog.Content className="fixed top-1/2 left-1/2 z-50 max-h-[92vh] w-[min(760px,calc(100%-1.5rem))] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-3xl border border-line bg-surface p-5 shadow-2xl outline-none sm:p-7">
             {selected && (
               <div>
@@ -144,7 +144,7 @@ export function Projects() {
                     <p className="mt-2 text-xs text-dim">{selected.year}</p>
                   </div>
                   <Dialog.Close aria-label="Close project details"
-                    className="grid size-11 shrink-0 place-items-center rounded-full border border-line hover:border-lime">
+                    className="grid size-11 shrink-0 place-items-center rounded-full border border-line hover:border-gold">
                     <X className="size-4" />
                   </Dialog.Close>
                 </div>
