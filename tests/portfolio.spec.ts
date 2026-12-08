@@ -34,6 +34,7 @@ test("desktop sections, projects, filters and modal work", async ({ page }) => {
     await element.scrollIntoViewIfNeeded();
     await expect.poll(async () => element.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
   }
+  await page.screenshot({ path: "test-results/desktop-full.png", fullPage: true });
 });
 
 test("certificates and contact actions work", async ({ page, context }) => {
@@ -66,6 +67,7 @@ test("printable resume is current and print action is wired", async ({ page }) =
   const pdf = await page.pdf({ format: "A4", printBackground: true });
   const pages = (pdf.toString("latin1").match(/\/Type\s*\/Page\b/g) || []).length;
   expect(pages).toBe(1);
+  await page.screenshot({ path: "test-results/resume-preview.png", fullPage: true });
 });
 
 test.describe("mobile navigation", () => {
@@ -78,5 +80,6 @@ test.describe("mobile navigation", () => {
     await expect(page).toHaveURL(/#education$/);
     await expect(page.getByRole("button", { name: "Open navigation menu" })).toHaveAttribute("aria-expanded", "false");
     await expect(page.getByRole("navigation", { name: "Mobile navigation" })).toHaveCount(0);
+    await page.screenshot({ path: "test-results/mobile-full.png", fullPage: true });
   });
 });
