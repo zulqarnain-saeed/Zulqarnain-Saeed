@@ -77,7 +77,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div id="mobile-navigation" className="fixed inset-x-0 top-[72px] bottom-0 z-40 overflow-y-auto border-t border-line bg-bg lg:hidden">
+        <div id="mobile-navigation" className="absolute inset-x-0 top-full z-40 h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-bg lg:hidden">
           <nav aria-label="Mobile navigation" className="mx-auto flex max-w-6xl flex-col px-5 py-5 sm:px-7">
             {links.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setOpen(false)}
