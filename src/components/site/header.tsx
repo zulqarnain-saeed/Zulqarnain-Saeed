@@ -49,22 +49,22 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-line/60 bg-bg/95 backdrop-blur-xl">
       <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between gap-3 px-5 sm:px-7">
         <a href="#top" onClick={() => setOpen(false)} aria-label="Zulqarnain Saeed, back to top" className="group flex items-center gap-2 font-display text-lg font-bold tracking-tight">
-          <span className="grid size-10 place-items-center rounded-xl border border-lime/30 bg-lime/10 text-sm text-lime">ZS</span>
-          <span className="hidden sm:inline">Zulqarnain<span className="text-lime">.</span></span>
+          <span className="grid size-10 place-items-center rounded-xl border border-gold/30 bg-gold/10 text-sm text-gold">ZS</span>
+          <span className="hidden sm:inline">Zulqarnain<span className="text-gold">.</span></span>
         </a>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-0.5 lg:flex">
           {links.map((link) => (
             <a key={link.href} href={link.href} aria-current={active === link.href ? "location" : undefined}
               className={cn("rounded-full px-2.5 py-2 text-[13px] font-medium text-muted transition-colors hover:bg-surface hover:text-fg",
-                active === link.href && "bg-surface text-lime")}>
+                active === link.href && "bg-surface text-gold")}>
               {link.label}
             </a>
           ))}
         </nav>
 
         <div className="flex items-center gap-2">
-          <a href={profile.resume} className="hidden min-h-10 items-center gap-1.5 rounded-full border border-line px-4 text-sm font-semibold text-fg hover:border-lime hover:text-lime sm:inline-flex">
+          <a href={profile.resume} className="hidden min-h-10 items-center gap-1.5 rounded-full border border-line px-4 text-sm font-semibold text-fg hover:border-gold hover:text-gold sm:inline-flex">
             View CV <ArrowUpRight className="size-3.5" />
           </a>
           <a href="#contact" onClick={() => setOpen(false)} className="primary-btn !min-h-10 !px-4">Let's connect</a>
@@ -81,11 +81,11 @@ export function Header() {
           <nav aria-label="Mobile navigation" className="mx-auto flex max-w-6xl flex-col px-5 py-5 sm:px-7">
             {links.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setOpen(false)}
-                className="border-b border-line py-3.5 font-display text-lg font-semibold hover:text-lime">
+                className="border-b border-line py-3.5 font-display text-lg font-semibold hover:text-gold">
                 {link.label}
               </a>
             ))}
-            <a href={profile.resume} onClick={() => setOpen(false)} className="py-4 text-sm font-semibold text-lime">View printable CV</a>
+            <a href={profile.resume} onClick={() => setOpen(false)} className="py-4 text-sm font-semibold text-gold">View printable CV</a>
           </nav>
         </div>
       )}
