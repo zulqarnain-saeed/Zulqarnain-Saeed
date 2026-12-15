@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**Computer Science Undergraduate | Software Engineering | Exploring AI & Cybersecurity**
+**Computer Science Undergraduate | C++ Developer**
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F766E?style=for-the-badge&logo=netlify&logoColor=white)](https://zulqarnain-saeed.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zulqarnain-saeed/)
@@ -26,7 +26,7 @@ I'm also exploring **AI safety, prompt-injection defenses, and security-aware lo
 
 | | |
 | :-- | :-- |
-| **Education** | BS Computer Science, University of Central Punjab (2024–2028 expected) |
+| **Education** | BS Computer Science, University of Central Punjab, Sep 2024 – 2028 (expected) |
 | **Current CGPA** | **3.53 / 4.00** |
 | **Primary focus** | C++, software engineering, DSA, OOP, operating systems |
 | **Award** | **17th place — HPE CodeWars 2025**, with **1,730 points** |
@@ -58,9 +58,9 @@ I'm also exploring **AI safety, prompt-injection defenses, and security-aware lo
 
 | Project | What I built and explored | Stack |
 | :-- | :-- | :-- |
-| **[Nexus Grid — Emergency Response & Resource Management](https://github.com/zulqarnain-saeed/Nexus-Grid-Recommendation-System)** | A city-response simulation with graph routing, Dijkstra's algorithm, BFS/DFS, emergency dispatch, resource tracking, citizen lookup and Huffman log archiving. | C++, DSA, graphs, heaps, AVL/BST |
-| **[Interactive Operating System Simulator](https://github.com/zulqarnain-saeed/Interactive-OS-Simulator)** | An interactive model of process scheduling (FCFS and priority), memory allocation, devices, virtual file operations and a simulation clock. | C++, OOP, STL |
-| **[ZAQ Bank Management System](https://github.com/zulqarnain-saeed/Zaq_Bank_Management_System)** | An educational banking workflow simulator with customer/employee menus, fund transfers, transaction history, validation and text-file persistence. | C++, functions, file handling |
+| **[Nexus Grid — Emergency Response & Resource Management](https://github.com/zulqarnain-saeed/Nexus-Grid-Recommendation-System)** (2026) | A city-response simulation with graph routing, Dijkstra's algorithm, BFS/DFS, emergency dispatch, resource tracking, citizen lookup and Huffman log archiving. | C++, DSA, graphs, heaps, AVL/BST |
+| **[Interactive Operating System Simulator](https://github.com/zulqarnain-saeed/Interactive-OS-Simulator)** (2026) | An interactive model of process scheduling (FCFS and priority), memory allocation, devices, virtual file operations and a simulation clock. | C++, OOP, STL |
+| **[ZAQ Bank Management System](https://github.com/zulqarnain-saeed/Zaq_Bank_Management_System)** (2025) | An educational banking workflow simulator with customer/employee menus, fund transfers, transaction history, validation and text-file persistence. | C++, functions, file handling |
 | **[Video Splicer](https://github.com/zulqarnain-saeed/video_splicer)** | A local, browser-based video cutting tool using native media capture and recording APIs, with browser-dependent export support. | HTML, CSS, JavaScript, MediaRecorder |
 | **[Zentorix Website](https://github.com/zulqarnain-saeed/zentorix)** | A responsive multi-section business website for services, portfolio, pricing, policies and contact information. | HTML, CSS, JavaScript |
 | **[Zakat Calculator](https://github.com/zulqarnain-saeed/Zakat_Calculator)** | A console calculator for assets, liabilities, a user-entered gold price, a gold-based Nisab threshold and a 2.5% Zakat estimate. | C++, functions, conditionals |
@@ -88,21 +88,21 @@ I'm also exploring **AI safety, prompt-injection defenses, and security-aware lo
 
 **Bachelor of Science in Computer Science**  
 **University of Central Punjab (UCP)** — Lahore, Pakistan  
-**September 2024 – 2028 (expected)** | **CGPA: 3.53 / 4.00**
+**Sep 2024 – 2028 (expected)** | **CGPA: 3.53 / 4.00**
 
 Academic interests include software engineering, data structures and algorithms, object-oriented programming, operating systems, databases and cybersecurity.
 
 ## Experience
 
 ### Student Ambassador — Success Factor
-**November 2026 – Present | Lahore, Pakistan**
+**Nov 2026 – Present | Lahore, Pakistan**
 
 - Promote educational programs and opportunities through campus and social media outreach.
-- Help connect students with relevant programs and coordinate student engagement activities.
+- Referred 50+ students and helped coordinate student engagement activities.
 - Build communication, outreach, collaboration and professional networking experience alongside my studies.
 
 ### Customer Support Representative — Mindbridge Pvt Ltd
-**May 2024 – July 2024 | Lahore, Pakistan**
+**May 2024 – Jul 2024 | Lahore, Pakistan**
 
 - Handled approximately **80–90 customer calls per day**, supporting customers through troubleshooting and clear communication.
 - Recorded interactions using CRM systems and achieved a reported **92% first-contact resolution** rate.
