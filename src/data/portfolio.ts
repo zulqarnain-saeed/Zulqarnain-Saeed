@@ -13,7 +13,7 @@ export const profile = {
   portrait: "/me.jpg",
   availability: "Available for software engineering internships",
   summary:
-    "Computer Science undergraduate at the University of Central Punjab. I develop C++ applications, explore operating-system concepts and algorithms, and build responsive web experiences. I'm strengthening my software engineering foundations while exploring AI, cybersecurity, DevOps and cloud engineering.",
+    "I study Computer Science at the University of Central Punjab in Lahore. I build C++ simulators that answer practical questions, from finding the shortest route for an ambulance to deciding which process runs next.",
 };
 
 export type SkillKey = "cpp" | "web" | "tools";

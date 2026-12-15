@@ -6,7 +6,7 @@ export function Education() {
     <section id="education" className="scroll-mt-24 border-t border-line bg-elev">
       <div className="section-shell">
         <p className="eyebrow">05 / Education</p>
-        <h2 className="section-title">Strong foundations.<br /><span className="text-gold">Continuous learning.</span></h2>
+        <h2 className="section-title">Computer Science{" "}<br /><span className="text-gold">at UCP</span></h2>
         <div className="mt-10 grid gap-5 lg:grid-cols-[1.15fr_.85fr]">
           <article className="glass-card relative overflow-hidden p-7 sm:p-9">
             <div aria-hidden className="absolute -top-10 -right-8 size-48 rounded-full bg-gold/5 blur-3xl" />

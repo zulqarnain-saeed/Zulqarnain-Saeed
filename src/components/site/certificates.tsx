@@ -14,8 +14,8 @@ export function Certificates() {
         <p className="eyebrow">07 / Certifications</p>
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
-            <h2 className="section-title">Courses that add<br /><span className="text-gold">to the foundation.</span></h2>
-            <p className="section-intro">Linux, networking, programming, security and professional development, drawn from my existing certificate records.</p>
+            <h2 className="section-title">Certifications{" "}<br /><span className="text-gold">and coursework</span></h2>
+            <p className="section-intro">Linux, networking, programming and security.{" "}<a className="text-gold underline underline-offset-4" href="https://www.credly.com/users/zulqarnain--saeed" target="_blank" rel="noopener noreferrer">View my Cisco badge on Credly</a></p>
           </div>
           <span className="rounded-full border border-line bg-bg px-4 py-2 text-sm text-muted">{certificates.length} listed credentials</span>
         </div>

@@ -83,7 +83,7 @@ export function Projects() {
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="eyebrow">04 / Selected projects</p>
-            <h2 className="section-title">Ideas brought to life.<br /><span className="text-gold">Code you can explore.</span></h2>
+            <h2 className="section-title">C++ simulators{" "}<br /><span className="text-gold">and web projects</span></h2>
             <p className="section-intro">Academic C++ systems, web interfaces and browser tools. Each project links to its source; live previews are provided where available.</p>
           </div>
           <a href="https://github.com/zulqarnain-saeed?tab=repositories" target="_blank" rel="noopener noreferrer"
@@ -102,7 +102,7 @@ export function Projects() {
             {expanded ? "Show featured projects only" : "Explore " + additional.length + " more projects"}
             <ChevronDown className={cn("size-4 transition-transform", expanded && "rotate-180")} />
           </button>
-          <p className="text-center text-xs text-dim">All {projects.length} public repositories are included in this portfolio.</p>
+          <p className="text-center text-xs text-dim">Showing {projects.length} projects across C++, web development and coursework.</p>
         </div>
         <div id="explore" className="scroll-mt-24" hidden={!expanded}>
           {expanded && (

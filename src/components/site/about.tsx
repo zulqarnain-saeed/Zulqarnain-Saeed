@@ -3,7 +3,7 @@ import { profile } from "@/data/portfolio";
 
 const principles = [
   { title: "Learn by building", text: "I turn coursework into interactive applications and develop my understanding through implementation.", icon: Code2 },
-  { title: "Understand the fundamentals", text: "Algorithms, software design, debugging and system behavior matter more to me than buzzwords.", icon: BookOpen },
+  { title: "Understand the fundamentals", text: "I compare algorithms by tracing how they behave on the same input.", icon: BookOpen },
   { title: "Keep improving", text: "I want to grow into a software engineer who writes maintainable, secure and useful systems.", icon: Compass },
 ];
 
@@ -13,9 +13,9 @@ export function About() {
       <div className="grid items-start gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-20">
         <div>
           <p className="eyebrow">01 / About</p>
-          <h2 className="section-title">Curious by nature.<br /><span className="text-gold">Practical by choice.</span></h2>
+          <h2 className="section-title">How I approach{" "}<br /><span className="text-gold">software design</span></h2>
           <p className="section-intro">
-            I enjoy the process of taking a concept from a diagram or idea to software that people can actually interact with.
+            In Nexus Grid, I used a graph to represent city roads and a priority queue to decide which emergency to handle first.
           </p>
           <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-gold hover:underline">
             Explore my GitHub <ArrowUpRight className="size-4" />

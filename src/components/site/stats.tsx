@@ -2,7 +2,7 @@ const stats = [
   { value: "3.53", unit: "/ 4.00", label: "Current CGPA" },
   { value: "17th", unit: "", label: "HPE CodeWars 2025" },
   { value: "1,730", unit: "", label: "CodeWars points" },
-  { value: "15", unit: "", label: "Public repositories" },
+  { value: "15", unit: "", label: "Portfolio projects" },
   { value: "2028", unit: "", label: "Expected graduation" },
 ];
 

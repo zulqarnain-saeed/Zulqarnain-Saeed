@@ -12,14 +12,14 @@ export function Hero() {
           </div>
 
           <p className="mt-9 flex items-center gap-2 text-sm font-medium tracking-wide text-muted">
-            <Code2 className="size-4 text-gold" /> Hello, I'm
+            <Code2 className="size-4 text-gold" /> Hello, I’m
           </p>
           <h1 className="mt-3 font-display text-[clamp(3.2rem,7.2vw,6rem)] leading-[1.03] font-bold tracking-[-0.055em]">
-            Zulqarnain
-            <span className="block text-gold">Saeed.</span>
+            Zulqarnain{" "}
+            <span className="block text-gold">Saeed</span>
           </h1>
           <p className="mt-6 font-display text-lg font-medium text-fg sm:text-[1.35rem]">
-            C++ developer. Aspiring software engineer.
+            C++ Developer · Algorithms &amp; Operating Systems
           </p>
           <p className="mt-4 max-w-xl text-[15px] leading-[1.85] text-muted sm:text-base">
             {profile.summary}

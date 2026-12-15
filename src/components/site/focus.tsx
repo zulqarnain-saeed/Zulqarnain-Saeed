@@ -8,7 +8,7 @@ export function Focus() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="eyebrow">02 / Areas of focus</p>
-            <h2 className="section-title">Where curiosity<br /><span className="text-gold">meets implementation.</span></h2>
+            <h2 className="section-title">What I’m{" "}<br /><span className="text-gold">learning</span></h2>
             <p className="section-intro">The foundations I'm working on today, and the directions I'm interested in next.</p>
           </div>
           <a href="#projects" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gold hover:underline">See project examples <ArrowUpRight className="size-4" /></a>

@@ -6,7 +6,7 @@ export function Experience() {
     <section id="experience" className="scroll-mt-24 border-t border-line">
       <div className="section-shell">
         <p className="eyebrow">06 / Experience and achievements</p>
-        <h2 className="section-title">Learning through<br /><span className="text-gold">real responsibilities.</span></h2>
+        <h2 className="section-title">Campus outreach{" "}<br /><span className="text-gold">and customer support</span></h2>
         <p className="section-intro">Work and outreach have shaped how I communicate, solve problems and collaborate alongside my technical studies.</p>
         <div className="mt-10 grid gap-6 lg:grid-cols-[1.25fr_.75fr]">
           <ol className="relative space-y-5 border-l border-line pl-6 sm:pl-9">

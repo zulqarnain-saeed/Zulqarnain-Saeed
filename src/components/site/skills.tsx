@@ -8,7 +8,7 @@ export function Skills() {
   return (
     <section id="skills" className="section-shell scroll-mt-24">
       <p className="eyebrow">03 / Technical toolkit</p>
-      <h2 className="section-title">Tools, languages and<br /><span className="text-gold">core CS foundations.</span></h2>
+      <h2 className="section-title">Languages, tools{" "}<br /><span className="text-gold">and core skills</span></h2>
       <p className="section-intro">Skills learned through coursework, personal practice and projects. I distinguish my current foundations from fields I'm still exploring.</p>
 
       <div className="mt-10 grid gap-4 md:grid-cols-2">
