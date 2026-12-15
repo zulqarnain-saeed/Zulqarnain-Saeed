@@ -112,14 +112,14 @@ Academic interests include software engineering, data structures and algorithms,
 
 | Certificate / course | Issuer | Year |
 | :-- | :-- | :-- |
-| **Linux Essentials** | Cisco Networking Academy / NDG | 2026 |
+| **[Linux Essentials](https://www.credly.com/users/zulqarnain--saeed/badges/credly)** | Cisco Networking Academy / NDG | 2026 |
 | **Programming with C++** | Simplilearn | 2025 |
 | **The Bits and Bytes of Computer Networking** | Google | 2025 |
 | **Play It Safe: Manage Security Risks** | Google | 2025 |
 | **Technical Support Fundamentals** | Google | 2025 |
 | **Programming for Everybody (Getting Started with Python)** | University of Michigan | 2024 |
 
-These entries reflect certificates listed in my publicly indexed LinkedIn profile and my updated CV. See [LinkedIn](https://www.linkedin.com/in/zulqarnain-saeed/) for my professional profile.
+[View my Cisco badge on Credly](https://www.credly.com/users/zulqarnain--saeed/badges/credly) · [View my résumé](https://zulqarnain-saeed.netlify.app/resume.html)
 
 ## Achievement
 
@@ -143,7 +143,7 @@ My goal is to keep building projects with useful functionality, clear documentat
 
 **Let's connect**
 
-[**Portfolio**](https://zulqarnain-saeed.netlify.app/) · [**LinkedIn**](https://www.linkedin.com/in/zulqarnain-saeed/) · [**Email**](mailto:zulqarnainsaeed2005@gmail.com)
+[**Portfolio**](https://zulqarnain-saeed.netlify.app/) · [**LinkedIn**](https://www.linkedin.com/in/zulqarnain-saeed/) · [**Credly**](https://www.credly.com/users/zulqarnain--saeed/badges/credly) · [**Email**](mailto:zulqarnainsaeed2005@gmail.com)
 
 *Open to software engineering internship opportunities.*
 
