@@ -51,7 +51,7 @@ export const projects: Project[] = [
   },
   {
     id: "os",
-    title: "Interactive OS Simulator",
+    title: "Interactive Operating System Simulator",
     eyebrow: "C++ / OOP / Systems",
     year: "2026",
     summary: "An interactive operating-system model covering processes, FCFS and priority scheduling, memory, devices and files.",
@@ -65,7 +65,7 @@ export const projects: Project[] = [
   },
   {
     id: "zaq",
-    title: "ZAQ Bank Management",
+    title: "ZAQ Bank Management System",
     eyebrow: "C++ / File Handling",
     year: "2025",
     summary: "Educational banking workflow simulator with customer and employee interfaces, transfers and transaction history.",
@@ -326,7 +326,7 @@ export const experience = [
   {
     org: "Mindbridge Pvt Ltd",
     role: "Customer Support Representative",
-    when: "May – Jul 2024",
+    when: "May 2024 – Jul 2024",
     place: "Lahore, Pakistan",
     points: [
       "Handled approximately 80–90 customer calls daily, documenting interactions in CRM systems.",
